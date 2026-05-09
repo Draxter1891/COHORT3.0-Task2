@@ -1,0 +1,449 @@
+@font-face {
+  font-family: Luxury-serif;
+  src: url("./assets/fonts/Luxury.otf");
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  background-image: url("./assets/img/bg.png");
+  background-size: cover;
+  background-position: center;
+}
+
+main {
+  height: 100%;
+}
+main header {
+  height: 10%;
+  position: relative;
+  top: 0;
+}
+main header h2 {
+  font-family: luxury-serif;
+  font-size: 40px;
+  position: absolute;
+  bottom: -10px;
+  left: 50px;
+  color: rgb(24, 24, 24);
+}
+main header nav ul {
+  list-style-type: none;
+  position: relative;
+  top: 40px;
+}
+main header nav ul li {
+  position: absolute;
+  font-size: 18px;
+  color: rgb(102, 102, 102);
+}
+main header nav ul #nav1 {
+  left: 400px;
+}
+main header nav ul #nav2 {
+  left: 500px;
+  border-bottom: 2px solid rgba(65, 65, 65, 0.664);
+  padding-bottom: 5px;
+}
+main header nav ul #nav3 {
+  left: 580px;
+}
+main header nav ul #nav4 {
+  left: 700px;
+}
+main header nav ul #nav5 {
+  left: 800px;
+}
+main header .topRight {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  right: 60px;
+}
+main header .topRight .topIcon {
+  font-size: 30px;
+  margin-left: 30px;
+  color: rgb(102, 102, 102);
+}
+main .hero {
+  position: relative;
+  height: 90%;
+}
+main .hero .left {
+  position: absolute;
+  left: 50px;
+  height: 100%;
+  width: 40%;
+}
+main .hero .left .leftOne {
+  position: relative;
+  left: 0;
+  top: 50px;
+  height: 15%;
+  width: 100%;
+}
+main .hero .left .leftOne .leaf {
+  position: absolute;
+  left: 2px;
+  top: 0;
+  font-size: 40px;
+  color: rgba(14, 95, 21, 0.486);
+  width: 30px;
+}
+main .hero .left .leftOne h3 {
+  position: absolute;
+  left: 50px;
+  top: 10px;
+  font-size: 20px;
+  color: rgba(14, 95, 21, 0.486);
+  font: luxury-serif;
+  font-weight: 500;
+}
+main .hero .left .leftTwo {
+  position: relative;
+  height: 85%;
+  width: 80%;
+}
+main .hero .left .leftTwo .hero-heading {
+  color: rgb(24, 24, 24);
+  position: absolute;
+  top: 20px;
+  font-size: 70px;
+  width: 300px;
+  font-family: luxury-serif;
+  line-height: 65px;
+  font-weight: 200;
+}
+main .hero .left .leftTwo .line {
+  height: 2px;
+  width: 80px;
+  background-color: rgb(124, 124, 124);
+  position: absolute;
+  top: 170px;
+}
+main .hero .left .leftThree {
+  position: relative;
+  bottom: 290px;
+  width: 80%;
+}
+main .hero .left .leftThree p {
+  font-size: 15px;
+  color: rgb(102, 102, 102);
+  width: 60%;
+}
+main .hero .left .leftFour {
+  position: relative;
+  bottom: 260px;
+  width: 80%;
+}
+main .hero .left .leftFour p {
+  font-size: 16px;
+  font-weight: 900;
+  color: rgb(61, 61, 61);
+  width: 60%;
+}
+main .hero .left .leftFour .circles {
+  position: absolute;
+  height: 20px;
+  width: 20px;
+  border-radius: 50%;
+  background-color: rgb(61, 61, 61);
+  bottom: 0px;
+}
+main .hero .left .leftFour #circle1 {
+  left: 80px;
+  background-color: rgb(124, 130, 108);
+}
+main .hero .left .leftFour #circle2 {
+  left: 120px;
+  background-color: rgb(227, 219, 211);
+}
+main .hero .left .leftFour #circle3 {
+  left: 160px;
+  background-color: rgb(224, 167, 166);
+}
+main .hero .left .leftFive {
+  position: relative;
+  bottom: 250px;
+  width: 80%;
+}
+main .hero .left .leftFive h3 {
+  font-size: 15px;
+  font-weight: bold;
+  color: rgb(41, 41, 41);
+  font-weight: 900;
+}
+main .hero .left .leftFive .left5-line {
+  height: 1.5px;
+  width: 20px;
+  background-color: rgb(102, 102, 102);
+  position: absolute;
+  top: 10px;
+  left: 60px;
+}
+main .hero .left .leftFive p {
+  width: 60%;
+  color: rgb(102, 102, 102);
+}
+main .hero .left .leftSix {
+  position: relative;
+  height: 80px;
+  width: 80%;
+  bottom: 250px;
+}
+main .hero .left .leftSix .left6i {
+  position: absolute;
+  height: 80%;
+  width: 30%;
+  bottom: 0px;
+}
+main .hero .left .leftSix .left6i .round-icon {
+  position: relative;
+  height: 40px;
+  width: 40px;
+  border-radius: 50%;
+  background-color: rgb(230, 226, 216);
+  margin-bottom: 10px;
+  margin-left: 30%;
+  padding: 3px;
+}
+main .hero .left .leftSix .left6i .round-icon i {
+  color: rgb(120, 122, 106);
+  font-size: 150%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+main .hero .left .leftSix .left6i h3 {
+  width: 50px;
+  font-size: 14px;
+  line-height: 16px;
+  margin-left: 30%;
+  color: rgb(39, 39, 39);
+}
+main .hero .left .leftSix .left6i:nth-child(3) {
+  left: 30%;
+  border-left: 1.5px solid rgb(102, 102, 102);
+}
+main .hero .left .leftSix .left6i:nth-child(5) {
+  left: 60%;
+  border-left: 1.5px solid rgb(102, 102, 102);
+}
+main .hero .right {
+  position: absolute;
+  right: 50px;
+  height: 100%;
+  width: 70%;
+}
+main .hero .right .rightOne {
+  width: 5%;
+  height: 60%;
+  position: relative;
+  top: 20%;
+  left: 15%;
+}
+main .hero .right .rightOne .right1-line {
+  height: 50px;
+  width: 2px;
+  background-color: rgb(124, 124, 124);
+  position: absolute;
+  bottom: 15%;
+  right: -50%;
+}
+main .hero .right .rightOne h3 {
+  transform: rotate(-90deg);
+  width: 250px;
+  font-size: 20px;
+  font-weight: 400;
+  position: absolute;
+  top: 25%;
+  font-family: Arial, Helvetica, sans-serif;
+  word-spacing: 5px;
+  left: -120%;
+  letter-spacing: 3px;
+}
+main .hero .right .rightTwo {
+  position: relative;
+  width: 60%;
+  height: 500px;
+  bottom: 280px;
+  left: 20%;
+}
+main .hero .right .rightTwo .right2-img {
+  position: absolute;
+  height: 80%;
+  width: 70%;
+  left: 10%;
+  border-radius: 15px;
+}
+main .hero .right .rightTwo .right2-img img {
+  height: 100%;
+  width: 100%;
+  border-radius: 15px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: 0% 15%;
+     object-position: 0% 15%;
+}
+main .hero .right .rightTwo .right2-img .price {
+  height: 40px;
+  width: 80px;
+  border-radius: 15px;
+  background-color: rgb(250, 247, 245);
+  z-index: 9;
+  position: absolute;
+  top: 5%;
+  left: 2%;
+  opacity: 0.9;
+}
+main .hero .right .rightTwo .right2-img .price p {
+  color: black;
+  font-weight: 600;
+  width: -moz-fit-content;
+  width: fit-content;
+  position: absolute;
+  left: 25%;
+  top: 25%;
+  opacity: 0.8;
+}
+main .hero .right .rightTwo .right2-img .rating {
+  position: absolute;
+  top: 5%;
+  right: 3%;
+  height: 40px;
+  width: 170px;
+  padding: 2px 50px;
+  background-color: rgb(250, 247, 245);
+  border-radius: 15px;
+  z-index: 9;
+  opacity: 0.9;
+}
+main .hero .right .rightTwo .right2-img .rating p {
+  position: absolute;
+  font-weight: 500;
+  width: -moz-fit-content;
+  width: fit-content;
+  opacity: 0.8;
+  left: 10%;
+  top: 20%;
+}
+main .hero .right .rightTwo .right2-img .rating .starRate {
+  position: absolute;
+  right: 10%;
+  top: 19%;
+  background-color: transparent;
+  width: -moz-fit-content;
+  width: fit-content;
+  height: -moz-fit-content;
+  height: fit-content;
+}
+main .hero .right .rightTwo .right2-img .rating i {
+  color: rgb(109, 115, 90);
+}
+main .hero .right .rightTwo .right2-img .add2cart {
+  position: absolute;
+  bottom: 5%;
+  right: -2%;
+  height: 80px;
+  width: 80px;
+  border-radius: 50%;
+  background-color: rgb(96, 102, 80);
+  z-index: 11;
+}
+main .hero .right .rightTwo .right2-img .add2cart i {
+  color: rgb(234, 237, 225);
+  font-size: 30px;
+  position: absolute;
+  right: 30%;
+  top: 10%;
+}
+main .hero .right .rightTwo .right2-img .add2cart p {
+  color: rgb(234, 237, 225);
+  font-size: 13px;
+  position: absolute;
+  right: 15%;
+  top: 60%;
+}
+main .hero .right .rightTwo .right2-bottom {
+  position: absolute;
+  bottom: 4%;
+  left: 5%;
+  height: 12%;
+  width: 80%;
+  border-radius: 20px;
+  box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.2);
+  background-color: rgb(242, 236, 230);
+}
+main .hero .right .rightTwo .right2-bottom .tags {
+  position: absolute;
+  width: 30%;
+  height: 70%;
+  top: 10%;
+}
+main .hero .right .rightTwo .right2-bottom .tags i {
+  position: absolute;
+  left: 10%;
+  top: 20%;
+  font-size: 30px;
+  color: rgb(124, 128, 111);
+}
+main .hero .right .rightTwo .right2-bottom .tags p {
+  position: absolute;
+  right: 20%;
+  top: 10%;
+  width: 50px;
+  color: rgb(59, 59, 59);
+}
+main .hero .right .rightTwo .right2-bottom .tags:nth-child(2) {
+  left: 30%;
+  width: 35%;
+  border-left: 1px solid rgb(102, 102, 102);
+}
+main .hero .right .rightTwo .right2-bottom .tags:nth-child(2) p {
+  width: 100px;
+  right: 0;
+}
+main .hero .right .rightTwo .right2-bottom .tags:nth-child(3) {
+  left: 65%;
+  border-left: 1px solid rgb(102, 102, 102);
+}
+main .hero .right .rightTwo .right2-bottom .tags:nth-child(3) p {
+  right: 10%;
+}
+main .hero .right .rightThree {
+  position: relative;
+  width: 10%;
+  height: 500px;
+  top: -800px;
+  left: 80%;
+}
+main .hero .right .rightThree .img-block {
+  width: 80%;
+  height: 80px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 12px;
+}
+main .hero .right .rightThree .img-block img {
+  width: 99%;
+  height: 99%;
+  border-radius: 10px;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+main .hero .right .rightThree .img-block:nth-child(1) {
+  border: 2px solid rgb(44, 44, 44);
+  margin-top: 20px;
+}/*# sourceMappingURL=style.css.map */
